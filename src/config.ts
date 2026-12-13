@@ -81,7 +81,6 @@ export const siteConfig = {
       name: "AutoParse",
       description:
         "Designed a multi-stage receipt understanding pipeline using CRAFT detection, TrOCR recognition, and LLM-based structuring, reaching 95% structured field coverage with high-throughput inference.",
-      link: "https://github.com/aarav2703/Smart-Bill-Split",
       skills: ["OCR", "TrOCR", "LLMs", "Computer Vision"],
     },
   ],
