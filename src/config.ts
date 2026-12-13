@@ -66,8 +66,8 @@ export const siteConfig = {
     {
       name: "RAG Evidence Lab: Comparative RAG Diagnostics",
       description:
-        "Built a full-stack RAG diagnostics lab comparing 8 retrieval strategies: vector, BM25, hybrid, rerank, GraphRAG-lite, vectorless, agentic, and multi-hop, on shared PDF corpora with evidence visualizations. Added HotpotQA benchmarking over 150 validation questions and 1,200 query-mode runs, reporting NDCG, Recall, MRR, MAP, and supporting-fact hit rate through a method-level comparison dashboard.",
-      link: "https://github.com/aarav2703/Autonomous-Research/tree/main",
+        "Built a workbench for comparing five retrieval methods on shared documents and inspecting the passages each method selects. In the documented HotpotQA run, hybrid retrieval reached Recall@10 of 0.772 versus 0.726 for dense retrieval.",
+      link: "https://github.com/aarav2703/rag-dashboard-and-comparison#readme",
       skills: ["RAG", "FAISS", "BM25", "Flask", "React", "D3"],
     },
     {
